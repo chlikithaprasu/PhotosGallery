@@ -10,14 +10,8 @@ struct PhotoDetailView: View {
             
             VStack(spacing: 20) {
                 
-                AsyncImage(url: URL(string: photo.url)) { image in
-                    image
-                        .resizable()
-                        .scaledToFit()
-                } placeholder: {
-                    ProgressView()
-                }
-                
+                CachedImageView(photo: photo)
+                .scaledToFit()
                 Text(photo.name)
                     .font(.title)
                     .fontWeight(.bold)

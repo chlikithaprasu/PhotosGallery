@@ -1,10 +1,3 @@
-//
-//  PhotoViewModel.swift
-//  PhotoGallery
-//
-//  Created by Likitha Lakshmi Prasanna Chadaram (V) on 23/09/26.
-//
-
 import Foundation
 enum ViewState {
     case loading
